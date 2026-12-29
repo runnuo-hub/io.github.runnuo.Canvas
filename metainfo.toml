@@ -1,0 +1,6 @@
+schema = 1
+id = "io.github.runnuo.Canvas"
+name = "Canvas & Diagrams"
+summary = "Render Mermaid diagrams, UI wireframes, design boards, data charts, and freeform 2D vectors onto the native canvas with optional SVG export"
+developer = "io.github.runnuo"
+icon = "icon.png"

@@ -1,0 +1,11 @@
+schema = 1
+id = "io.github.runnuo.Canvas"
+runtime_id = "canvas"
+kind = "tool"
+version = "0.0.1"
+target = "linux-x86_64"
+digest = "19a14ddc44fd5a9264386122a1352438b23d0ebb7aca10d40066821200de8bab"
+
+[files]
+"tool.toml" = "6e74a6d8f5869f51fa25ceb9c7908a3088a105f2b4b148a83368ca785139a3a2"
+"bin/nuo-tool-canvas" = "5559bdacd75a9abf1ce383ec868924b693148650318f9b903c981adaa78b87b3"
